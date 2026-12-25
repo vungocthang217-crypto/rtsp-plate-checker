@@ -1,0 +1,3 @@
+[submodule "third_party/vietnam-license-plate-recognition"]
+	path = third_party/vietnam-license-plate-recognition
+	url = https://github.com/JunnDung/vietnam-license-plate-recognition.git

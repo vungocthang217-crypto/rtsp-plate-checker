@@ -1,0 +1,34 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ultralytics/
+
+# Local runtime data
+config.json
+telegram-settings.json
+telegram-cameras.json
+ui-settings.json
+data-settings.json
+detections.db
+snapshots/
+
+# Generated build outputs
+dist/
+packaging/cache/
+build/
+*.exe
+*.msi
+*.zip
+
+# Trained model and local binaries
+*.onnx
+*.pt
+*.pth
+*.engine
+
+# Editors and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

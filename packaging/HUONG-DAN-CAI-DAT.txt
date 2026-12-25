@@ -1,0 +1,48 @@
+RTSP PLATE CHECKER — CÀI TRÊN MÁY WINDOWS KHÁC
+
+Yêu cầu: Windows 10/11 x64, Internet để tải thư viện và kết nối được camera.
+
+1. Chép RTSP-Plate-Checker-Setup-x64.exe sang máy mới rồi chạy.
+2. Bộ cài kiểm tra Python 3.12 x64. Nếu thiếu, nó chạy bộ cài Python đã nhúng
+   và tạo môi trường riêng cho ứng dụng. Không cần cài Python trước.
+3. Chờ tải thư viện và kiểm tra mô hình AI. Lần đầu có thể mất vài phút.
+4. Mở RTSP Plate Checker từ Start Menu. Nếu cần, nhấn Win+R và mở:
+   %LOCALAPPDATA%\RTSPPlateChecker\App\start.cmd
+5. Chọn Thêm camera và nhập lại địa chỉ RTSP. Trong Cài đặt, nhập lại
+   Bot Token và Chat ID nếu dùng Telegram, rồi bấm Kiểm tra kết nối.
+   Trước khi bật bot trên máy mới, tắt app cũ nếu hai máy dùng cùng bot.
+
+CHIA SẺ BOT TELEGRAM BẰNG MẬT KHẨU
+
+Trong Cài đặt, nhập mật khẩu bot rồi bấm Lưu Telegram. Chia sẻ tên bot
+và mật khẩu cho người được phép nhận ảnh. Họ mở chat riêng với bot,
+bấm Start, gửi mật khẩu rồi chọn camera muốn nhận. Muốn ngừng truy cập,
+người dùng gửi /logout. Đổi mật khẩu trong app buộc mọi người đăng nhập lại.
+App phải đang chạy để trả lời menu; bật Gửi Telegram để gửi ảnh sự kiện.
+
+CÀI PYTHON THỦ CÔNG NẾU BỘ CÀI BÁO LỖI
+
+1. Tải Windows installer (64-bit) tại:
+   https://www.python.org/downloads/release/python-31210/
+2. Chạy Install Now, giữ các thành phần pip và Tcl/Tk.
+   Có thể tích Add python.exe to PATH để gọi Python trong terminal.
+3. Mở terminal mới, gõ python --version để kiểm tra 3.12.x, rồi chạy
+   lại RTSP-Plate-Checker-Setup-x64.exe.
+
+XEM LẠI VIDEO
+
+Việc nhận diện và gửi ảnh Telegram không cần FFmpeg riêng. Để xem lại
+video từ đầu ghi trong Tra cứu, cài FFmpeg có cả ffplay và ffprobe:
+
+   winget install --id Gyan.FFmpeg --exact
+
+Sau đó đóng và mở lại ứng dụng. Nếu chưa có winget, tải bản Windows
+từ https://www.gyan.dev/ffmpeg/builds/ và thêm thư mục bin vào PATH.
+
+DỮ LIỆU
+
+Bộ cài không chứa camera, mật khẩu, token Telegram, ảnh hay cơ sở dữ liệu
+cũ. Dữ liệu cài mới được tạo ở %LOCALAPPDATA%\RTSPPlateChecker\App.
+Có thể chọn thư mục khác trong Cài đặt của app.
+
+Nếu app không hiện cửa sổ, chạy start-debug.cmd trong thư mục App để đọc lỗi.

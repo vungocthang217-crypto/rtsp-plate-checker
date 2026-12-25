@@ -1,0 +1,11 @@
+fast-alpr[onnx-directml]==0.4.0
+fast-plate-ocr==1.1.0
+open-image-models==0.6.0
+onnxruntime-directml==1.24.4
+opencv-python==5.1.0.95
+opencv-python-headless==5.1.0.95
+pillow==13.0.0
+customtkinter==5.2.2
+ultralytics==8.3.228
+torch==2.16.0
+torchvision==0.29.2
